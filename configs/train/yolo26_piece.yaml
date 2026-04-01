@@ -1,0 +1,16 @@
+model: yolo26n.pt
+data: data/yolo_piece/dataset.yaml
+epochs: 100
+imgsz: 960
+batch: -1
+workers: 8
+patience: 25
+seed: 42
+project: runs/train
+name: yolo26-piece
+pretrained: true
+cache: false
+close_mosaic: 10
+save_period: 10
+device:
+
